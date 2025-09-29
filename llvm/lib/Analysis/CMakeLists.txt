@@ -75,6 +75,7 @@ add_llvm_component_library(LLVMAnalysis
   DXILMetadataAnalysis.cpp
   EphemeralValuesCache.cpp
   FloatingPointPredicateUtils.cpp
+  FunctionCalls.cpp
   FunctionPropertiesAnalysis.cpp
   GlobalsModRef.cpp
   GuardUtils.cpp
